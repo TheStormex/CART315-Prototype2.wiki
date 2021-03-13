@@ -20,6 +20,10 @@ Random effects could make the game more exciting but could also annoy the player
 
 Overall, it seems the game does not have glitches. Although during the class live playtest, there seemed to be a case where the player lost when they should not have lost.
 
+Fred:
+
+Healing is already in the game, blocking and disabling would be cool though.
+
 It seems most playtesters were not used to strategic RPGs and found the game too challenging. I could make the game begin easily and slowly become more difficult in future levels.
 
 The 0-10 rating system is used so I can understand if my intention is well expressed through the game. For example, if I tried to make a scary game and it turned out not scary for anyone, the score would be low while if everyone found it scary, it would be high.
